@@ -1,0 +1,2 @@
+# Netlify: serve index.html for every route so refresh works on nested routes.
+/*    /index.html   200
